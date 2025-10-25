@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pickup Request – Lummah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.jpeg" alt="Lummah logo" />
+    </div>
+    <nav>
+      <a href="index_en.html">Home</a>
+      <a href="pricing_en.html">Plans</a>
+      <a href="pickup_en.html">Pickup Request</a>
+      <a href="account_en.html">My Account</a>
+      <a href="faq_en.html">FAQ</a>
+      <a href="contact_en.html">Contact Us</a>
+      <a href="pickup.html">العربية</a>
+    </nav>
+  </header>
+  <section>
+    <h2>Shoe Pickup Request</h2>
+    <p>
+      We’ll be happy to pick up your shoes and clean them! Please fill out the
+      form below to request pickup. We’ll contact you to confirm the schedule
+      and details. Alternatively, you can send your request directly via
+      WhatsApp at <a href="https://wa.me/90118807">90118807</a>.
+    </p>
+    <form action="mailto:lummah980@gmail.com" method="post" enctype="text/plain">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="city">City</label>
+      <select id="city" name="city" required>
+        <option value="Salalah">Salalah</option>
+        <option value="Muscat">Muscat</option>
+        <option value="Sohar">Sohar</option>
+        <option value="Nizwa">Nizwa</option>
+        <option value="Buraimi">Buraimi</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="address">Detailed Address</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="pairs">Number of Pairs</label>
+      <input type="number" id="pairs" name="pairs" min="1" required />
+
+      <label for="datetime">Pickup Time</label>
+      <input type="datetime-local" id="datetime" name="datetime" required />
+
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+  <footer>
+    <p>
+      Contact us: WhatsApp
+      <a href="https://wa.me/90118807">90118807</a> – Email
+      <a href="mailto:lummah980@gmail.com">lummah980@gmail.com</a>
+    </p>
+    <p>© 2025 Lummah. All rights reserved.</p>
+  </footer>
+</body>
+</html>

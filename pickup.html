@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حجز الاستلام – Lummah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.jpeg" alt="شعار Lummah" />
+    </div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="pricing.html">الباقات</a>
+      <a href="pickup.html">حجز الاستلام</a>
+      <a href="account.html">حسابي</a>
+      <a href="faq.html">الأسئلة الشائعة</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="pickup_en.html">English</a>
+    </nav>
+  </header>
+  <section>
+    <h2>طلب استلام الأحذية</h2>
+    <p>
+      يسعدنا استلام أحذيتك وتنظيفها! يرجى ملء النموذج أدناه لطلب خدمة
+      الاستلام. سيتم التواصل معك لتأكيد الموعد والتفاصيل. إذا كنت تفضّل،
+      يمكنك أيضًا إرسال طلبك مباشرة عبر واتساب إلى
+      <a href="https://wa.me/90118807">90118807</a>.
+    </p>
+    <form action="mailto:lummah980@gmail.com" method="post" enctype="text/plain">
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">رقم الهاتف</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="city">المدينة</label>
+      <select id="city" name="city" required>
+        <option value="صلالة">صلالة</option>
+        <option value="مسقط">مسقط</option>
+        <option value="صحار">صحار</option>
+        <option value="نزوى">نزوى</option>
+        <option value="البريمي">البريمي</option>
+        <option value="أخرى">أخرى</option>
+      </select>
+
+      <label for="address">العنوان بالتفصيل</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="pairs">عدد الأزواج</label>
+      <input type="number" id="pairs" name="pairs" min="1" required />
+
+      <label for="datetime">موعد الاستلام</label>
+      <input type="datetime-local" id="datetime" name="datetime" required />
+
+      <button type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+  <footer>
+    <p>
+      للتواصل: واتساب <a href="https://wa.me/90118807">90118807</a> – بريد
+      إلكتروني
+      <a href="mailto:lummah980@gmail.com">lummah980@gmail.com</a>
+    </p>
+    <p>© 2025 Lummah. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
